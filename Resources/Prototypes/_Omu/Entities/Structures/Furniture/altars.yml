@@ -21,6 +21,6 @@
     effectProto: EffectSpark
     soundPath: /Audio/Effects/hallelujah.ogg
   - type: PointLight
-    color: "#366db5"
+    color: "#ffd414"
     radius: 1.5
     energy: 1
